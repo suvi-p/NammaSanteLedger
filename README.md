@@ -149,7 +149,7 @@ app/build/outputs/apk/debug/app-debug.apk
 
 ## Download APK
 
-📲 **[Download NammaSanteLedger APK](https://drive.google.com/file/d/1zahwmOg9ukfxM281STBtNp8e121lrGl6/view?usp=drive_link)**
+**[Download NammaSanteLedger APK](https://drive.google.com/file/d/1zahwmOg9ukfxM281STBtNp8e121lrGl6/view?usp=drive_link)**
 
 Install directly on any Android 7.0+ device (enable "Install from unknown sources" in device settings).
 
@@ -216,7 +216,3 @@ lifecycleViewmodelCompose = "2.8.6"
 - **Total Lines of Code:** ~4,000
 
 ---
-
-
-
-*"Namma Santhe" means "Our Market" in Kannada. This app moves the weekly rural market economy from paper to pixels.*
